@@ -1,26 +1,26 @@
 {
   "schema_version": "1.1",
-  "last_checked_at": "2026-12-07T07:04:33.067008+00:00",
+  "last_checked_at": "2026-12-14T07:13:13.426374+00:00",
   "policy": {
     "berri_role": "upstream dependency source of truth \u2014 PyPI package source",
     "openhands_role": "ecosystem signal / integration pattern observer \u2014 NOT a runtime dependency source"
   },
   "litellm_upstream": {
-    "latest_release_tag": "v1.112.2",
-    "latest_release_date": "2026-12-04T22:43:20Z",
-    "release_url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.2",
-    "main_branch_sha": "1b47d9144bc67f860599ef06f625506da8039ed3",
-    "main_branch_updated": "2026-12-06T20:14:55Z"
+    "latest_release_tag": "v1.113.4",
+    "latest_release_date": "2026-12-13T04:22:53Z",
+    "release_url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.4",
+    "main_branch_sha": "d143aad4a62cc616f050c98d46cc8c22f2dbdbb0",
+    "main_branch_updated": "2026-12-13T19:04:43Z"
   },
   "openhands_fork": {
     "head_sha": "8a3a0f4db13d2090821b46c56dd3a680eae6e0a2",
     "last_updated": "2026-12-03T02:44:39Z",
-    "pushed_at": "2026-12-07T00:15:34Z",
+    "pushed_at": "2026-12-14T00:17:35Z",
     "open_issues_count": 2,
     "fork_of": "BerriAI/litellm",
     "role": "ecosystem_signal_only",
     "commits_behind": 0,
-    "commits_ahead": 28428
+    "commits_ahead": 29015
   },
   "openhands_watched_files": {
     "litellm/__init__.py": {
